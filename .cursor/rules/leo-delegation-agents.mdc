@@ -1,0 +1,37 @@
+---
+description: Délégation agents spécialisés lors de l'édition ou consultation des specs
+globs: ages/**/*.yaml.md, agents/**/*
+alwaysApply: false
+---
+
+# Délégation agents — specs Leo
+
+## Édition de specs
+
+- Respecter le champ YAML `professions` : enrichir le `AGENT.md` correspondant si la spec évolue.
+- Renseigner `routing.primary_agent` et `routing.model_tier` (low | medium | high | critical).
+- Domaine `sante` : `ai_assistant.must_escalate` non vide.
+
+## Consultation utilisateur sur une spec
+
+Déléguer à l'agent `routing.primary_agent` avec le `model` du `agents/registry.yaml`.
+
+| Préfixe spec | Agent principal |
+|--------------|-----------------|
+| sante-* | pediatre ou pericultrice si âge ≤ 24 mois |
+| se-*, par-* | educateur (+ pericultrice si < 2 ans) |
+| dev-* | educateur, pediatre |
+| scol-* | maitre-ecole |
+| cult-* | culture-fr |
+| num-* | numerique-ia |
+
+## Format Task
+
+```
+Rôle: {agent_id} — lire agents/{id}/AGENT.md
+Âge: {age_band} (né 2026)
+Specs: {chemins}
+Question: {verbatim}
+Modèle: {model}
+Retour: red_flags en premier, specs citées
+```

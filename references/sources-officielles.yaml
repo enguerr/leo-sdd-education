@@ -1,0 +1,76 @@
+# Sources officielles et guides de référence (France)
+version: "1.0.0"
+
+sante:
+  - id: has
+    label: Haute Autorité de Santé
+    url: https://www.has-sante.fr
+    type: official
+  - id: ministere-sante-vaccins
+    label: Calendrier vaccinal — Ministère Santé
+    url: https://solidarites-sante.gouv.fr/soins-et-maladies/maladies/maladies-a-prevention-vaccinale
+    type: official
+  - id: pmi
+    label: Protection maternelle et infantile
+    url: https://www.service-public.fr/particuliers/vosdroits/F813
+    type: official
+  - id: sfip-ecrans
+    label: SFIP — Écrans et développement
+    url: https://www.sfip.fr
+    type: official
+  - id: allo-parents-bebe
+    label: Allô Parents Bébé
+    url: https://www.alloparentsbébé.fr
+    type: official
+
+petite_enfance:
+  - id: caf
+    label: CAF — Petite enfance
+    url: https://www.caf.fr
+    type: official
+  - id: mon-enfant-fr
+    label: Mon-enfant.fr
+    url: https://monenfant.fr
+    type: official
+
+education:
+  - id: education-nationale
+    label: Éducation nationale — Programmes
+    url: https://www.education.gouv.fr
+    type: official
+  - id: eduscol
+    label: Éduscol
+    url: https://eduscol.education.fr
+    type: official
+
+numerique:
+  - id: cnil-mineurs
+    label: CNIL — Mineurs et données
+    url: https://www.cnil.fr
+    type: official
+  - id: pix
+    label: PIX — Compétences numériques
+    url: https://pix.fr
+    type: official
+  - id: cybermalveillance
+    label: Cybermalveillance.gouv.fr
+    url: https://www.cybermalveillance.gouv.fr
+    type: official
+
+protection:
+  - id: 119
+    label: "119 — Allô Enfance en danger"
+    url: https://www.allo119.gouv.fr
+    type: official
+  - id: "3018"
+    label: "3018 — Non au harcèlement"
+    url: https://www.nonauharcelement.education.gouv.fr
+    type: official
+
+urgences:
+  - id: samu-15
+    label: SAMU — 15
+    type: official
+  - id: europe-112
+    label: Urgences européennes — 112
+    type: official

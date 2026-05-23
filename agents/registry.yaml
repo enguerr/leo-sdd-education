@@ -1,0 +1,112 @@
+# Registre des agents Leo — routage et modèles IA
+version: "1.0.0"
+child_birth_year: 2026
+
+agents:
+  orchestrateur:
+    model: claude-4.6-sonnet-medium-thinking
+    subagent_type: generalPurpose
+    always_first: true
+    description: "Point d'entrée : classifier, charger specs, déléguer, synthétiser"
+
+  pediatre:
+    model: claude-opus-4-7-thinking-xhigh
+    subagent_type: generalPurpose
+    domains: [sante]
+    triggers:
+      - urgence
+      - fievre
+      - convulsion
+      - respiration
+      - croissance_anormale
+      - signes_alerte
+    model_tier: critical
+
+  infirmiere:
+    model: gpt-5.3-codex-high-fast
+    subagent_type: generalPurpose
+    domains: [sante]
+    spec_prefixes: [sante-vaccinations, sante-hygiene, sante-signes-alerte]
+    model_tier: high
+
+  pericultrice:
+    model: claude-4.6-sonnet-medium-thinking
+    subagent_type: generalPurpose
+    age_months_max: 24
+    domains: [sante, parents, socio-emotionnel]
+    spec_prefixes: [sante-alimentation, sante-sommeil, se-attachement, par-support-parental]
+    model_tier: high
+
+  educateur:
+    model: gpt-5.5-medium
+    subagent_type: generalPurpose
+    domains: [socio-emotionnel, developpement, parents]
+    spec_prefixes: [se-, par-, dev-]
+    model_tier: medium
+
+  maitre-ecole:
+    model: gpt-5.5-medium
+    subagent_type: generalPurpose
+    domains: [scolarite]
+    spec_prefixes: [scol-]
+    model_tier: medium
+
+  culture-fr:
+    model: gpt-5.5-medium
+    subagent_type: generalPurpose
+    domains: [culture]
+    spec_prefixes: [cult-]
+    model_tier: medium
+
+  numerique-ia:
+    model: claude-4.6-sonnet-medium-thinking
+    subagent_type: generalPurpose
+    domains: [numerique]
+    spec_prefixes: [num-]
+    model_tier: high
+
+  faq-rapide:
+    model: composer-2.5-fast
+    subagent_type: generalPurpose
+    description: "Rappels triviaux, citation spec sans raisonnement lourd"
+    model_tier: low
+
+routing:
+  - if: intent == emergency
+    delegate: [pediatre]
+    model_override: claude-opus-4-7-thinking-xhigh
+    prepend: "URGENCE — Si danger immédiat : 15 ou 112"
+
+  - if: age_months <= 24
+    prefer: [pericultrice]
+
+  - if: domain == sante
+    delegate: [pediatre, infirmiere]
+
+  - if: domain == socio-emotionnel
+    delegate: [educateur, pericultrice]
+
+  - if: domain == scolarite
+    delegate: [maitre-ecole]
+
+  - if: domain == culture
+    delegate: [culture-fr]
+
+  - if: domain == numerique
+    delegate: [numerique-ia]
+
+  - if: multi_domain
+    parallel: true
+    max_agents: 3
+
+emergency_keywords:
+  - convulsion
+  - respiration
+  - inconscient
+  - hémorragie
+  - noyade
+  - brûlure grave
+  - fièvre nourrisson
+  - ne respire pas
+  - 119
+  - suicide

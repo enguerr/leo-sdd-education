@@ -1,0 +1,81 @@
+---
+id: dev-langage
+version: "1.0.0"
+age_band: "022-5-ans-gs"
+age_months: { min: 60, max: 72 }
+domain: developpement
+professions: [educateur, pediatre]
+priority: high
+child_birth_year: 2026
+
+objectives:
+  - "Accompagner langage et communication à l'âge 5 ans — Grande section"
+  - "Respecter le cadre culturel et réglementaire français"
+  - "Adapter les conseils à l'ère de l'IA (co-régulation)"
+milestones:
+  - id: dev-langage-jalon-1
+    description: "Repères typiques pour 5 ans — Grande section — voir PMI / EN / pédiatre"
+    typical: true
+activities:
+  - id: dev-langage-activite-1
+    duration_min: 15
+    materials:
+      - "temps calme"
+      - "adulte disponible"
+    adult_role: "Pratiquer une activité adaptée à langage et communication"
+french_context:
+  institutions: [PMI, Education nationale, pediatre, CAF]
+  norms: ["Cadre français des 1000 premiers jours", "Laïcité à l'école", "RGPD mineurs"]
+  vocabulary: ["5 ans — Grande section"]
+
+digital_ai:
+  screens: very_limited
+  ai_assistant_role: "Conseiller les parents sur langage et communication ; pas de diagnostic"
+  data_privacy: "Minimiser les données ; consentement parental"
+
+ai_assistant:
+  tone: [bienveillant, factuel, non culpabilisant]
+  may_suggest:
+    - "Activités adaptées à 5 ans — Grande section"
+    - "Consulter PMI, école ou pédiatre selon le sujet"
+  must_escalate:
+    - "Situation de danger pour l'enfant"
+    - "Harcèlement grave"
+  must_not:
+    - "Remplacer un professionnel"
+    - "Diagnostic médical à distance"
+  sample_parent_questions:
+    - "Question courante sur langage et communication à 5 ans — Grande section"
+red_flags:
+  []
+sources:
+  - label: "HAS / Éducation nationale / CNIL"
+    type: official
+    url: "https://www.has-sante.fr"
+
+routing:
+  primary_agent: educateur
+  secondary_agents: [pediatre]
+  model_tier: medium
+---
+
+# Langage et communication — 5 ans — Grande section
+
+## Ce qu'il faut savoir
+
+À **5 ans — Grande section**, cette compétence s'inscrit dans le développement d'un enfant né en **2026**, 
+dans le contexte **français** (PMI, école, repères officiels). 
+Voir aussi [`numerique-ia/progression-0-18.md`](../../numerique-ia/progression-0-18.md) pour les écrans et l'IA.
+
+## Ce que les parents font concrètement
+
+1. Observer les repères de **langage et communication** pour l'âge.
+2. Adapter selon le tempérament de l'enfant (pas de comparaison culpabilisante).
+3. En cas de doute médical : contacter le **pédiatre** ou le **15** si urgence.
+4. Utiliser l'assistant IA comme **soutien**, pas comme substitut aux professionnels.
+
+## Ce que l'assistant IA peut dire / ne pas dire
+
+**Peut** : proposer des activités, citer cette spec, orienter vers les services français.
+
+**Ne doit pas** : diagnostiquer, culpabiliser, encourager un usage d'écran non adapté à l'âge.

@@ -1,0 +1,81 @@
+---
+id: cult-vivre-ensemble
+version: "1.0.0"
+age_band: "031-14-ans-3e"
+age_months: { min: 168, max: 180 }
+domain: culture
+professions: [culture-fr]
+priority: medium
+child_birth_year: 2026
+
+objectives:
+  - "Accompagner vivre-ensemble à l'âge 14 ans — 3e"
+  - "Respecter le cadre culturel et réglementaire français"
+  - "Adapter les conseils à l'ère de l'IA (co-régulation)"
+milestones:
+  - id: cult-vivre-ensemble-jalon-1
+    description: "Repères typiques pour 14 ans — 3e — voir PMI / EN / pédiatre"
+    typical: true
+activities:
+  - id: cult-vivre-ensemble-activite-1
+    duration_min: 15
+    materials:
+      - "temps calme"
+      - "adulte disponible"
+    adult_role: "Pratiquer une activité adaptée à vivre-ensemble"
+french_context:
+  institutions: [PMI, Education nationale, pediatre, CAF]
+  norms: ["Cadre français des 1000 premiers jours", "Laïcité à l'école", "RGPD mineurs"]
+  vocabulary: ["14 ans — 3e"]
+
+digital_ai:
+  screens: supervised
+  ai_assistant_role: "Conseiller les parents sur vivre-ensemble ; pas de diagnostic"
+  data_privacy: "Minimiser les données ; consentement parental"
+
+ai_assistant:
+  tone: [bienveillant, factuel, non culpabilisant]
+  may_suggest:
+    - "Activités adaptées à 14 ans — 3e"
+    - "Consulter PMI, école ou pédiatre selon le sujet"
+  must_escalate:
+    - "Situation de danger pour l'enfant"
+    - "Harcèlement grave"
+  must_not:
+    - "Remplacer un professionnel"
+    - "Diagnostic médical à distance"
+  sample_parent_questions:
+    - "Question courante sur vivre-ensemble à 14 ans — 3e"
+red_flags:
+  []
+sources:
+  - label: "HAS / Éducation nationale / CNIL"
+    type: official
+    url: "https://www.has-sante.fr"
+
+routing:
+  primary_agent: culture-fr
+  secondary_agents: [educateur]
+  model_tier: medium
+---
+
+# Vivre-ensemble — 14 ans — 3e
+
+## Ce qu'il faut savoir
+
+À **14 ans — 3e**, cette compétence s'inscrit dans le développement d'un enfant né en **2026**, 
+dans le contexte **français** (PMI, école, repères officiels). 
+Voir aussi [`numerique-ia/progression-0-18.md`](../../numerique-ia/progression-0-18.md) pour les écrans et l'IA.
+
+## Ce que les parents font concrètement
+
+1. Observer les repères de **vivre-ensemble** pour l'âge.
+2. Adapter selon le tempérament de l'enfant (pas de comparaison culpabilisante).
+3. En cas de doute médical : contacter le **pédiatre** ou le **15** si urgence.
+4. Utiliser l'assistant IA comme **soutien**, pas comme substitut aux professionnels.
+
+## Ce que l'assistant IA peut dire / ne pas dire
+
+**Peut** : proposer des activités, citer cette spec, orienter vers les services français.
+
+**Ne doit pas** : diagnostiquer, culpabiliser, encourager un usage d'écran non adapté à l'âge.

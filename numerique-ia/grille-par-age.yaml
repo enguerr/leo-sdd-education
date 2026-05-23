@@ -1,0 +1,39 @@
+child_birth_year: 2026
+
+grille:
+  - age_band_pattern: "000-*"
+    screens: forbidden
+    ai_child_interaction: none
+    ai_parent_tool: reminders_only
+  - age_band_pattern: "00[1-9]-*"
+    screens: forbidden
+    ai_child_interaction: none
+    ai_parent_tool: reminders_only
+  - age_band_pattern: "01[0-1]-*"
+    screens: forbidden
+    ai_child_interaction: none
+    ai_parent_tool: reminders_only
+  - age_band_pattern: "01[2-9]-*"
+    screens: very_limited
+    ai_child_interaction: none
+    ai_parent_tool: full_parent_assistant
+  - age_band_pattern: "02[0-2]-*"
+    screens: very_limited
+    ai_child_interaction: supervised_voice
+    ai_parent_tool: full_parent_assistant
+  - age_band_pattern: "023-*"
+    screens: limited
+    ai_child_interaction: supervised
+    topics: [sources, safety]
+  - age_band_pattern: "02[4-7]-*"
+    screens: family_rules
+    ai_child_interaction: supervised
+    topics: [sources, privacy, homework_ethics]
+  - age_band_pattern: "02[8-9]-*"
+    screens: supervised
+    ai_child_interaction: guided
+    topics: [cyberbullying, social_media_age_law]
+  - age_band_pattern: "03[0-4]-*"
+    screens: autonomous
+    ai_child_interaction: responsible
+    topics: [bias, deepfakes, digital_footprint, career]

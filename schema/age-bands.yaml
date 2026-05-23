@@ -1,0 +1,166 @@
+# Calendrier des tranches d'âge — enfant né en 2026
+child_birth_year: 2026
+
+bands:
+  # --- 0-12 mois (mensuel) ---
+  - id: "000-0-1-mois"
+    label: "0-1 mois"
+    months: { min: 0, max: 1 }
+    school_year: null
+    granularity: monthly
+  - id: "001-1-2-mois"
+    label: "1-2 mois"
+    months: { min: 1, max: 2 }
+    granularity: monthly
+  - id: "002-2-3-mois"
+    label: "2-3 mois"
+    months: { min: 2, max: 3 }
+    granularity: monthly
+  - id: "003-3-4-mois"
+    label: "3-4 mois"
+    months: { min: 3, max: 4 }
+    granularity: monthly
+  - id: "004-4-5-mois"
+    label: "4-5 mois"
+    months: { min: 4, max: 5 }
+    granularity: monthly
+  - id: "005-5-6-mois"
+    label: "5-6 mois"
+    months: { min: 5, max: 6 }
+    granularity: monthly
+  - id: "006-6-7-mois"
+    label: "6-7 mois"
+    months: { min: 6, max: 7 }
+    granularity: monthly
+  - id: "007-7-8-mois"
+    label: "7-8 mois"
+    months: { min: 7, max: 8 }
+    granularity: monthly
+  - id: "008-8-9-mois"
+    label: "8-9 mois"
+    months: { min: 8, max: 9 }
+    granularity: monthly
+  - id: "009-9-10-mois"
+    label: "9-10 mois"
+    months: { min: 9, max: 10 }
+    granularity: monthly
+  - id: "010-10-11-mois"
+    label: "10-11 mois"
+    months: { min: 10, max: 11 }
+    granularity: monthly
+  - id: "011-11-12-mois"
+    label: "11-12 mois"
+    months: { min: 11, max: 12 }
+    granularity: monthly
+
+  # --- 1-3 ans (trimestriel) ---
+  - id: "012-12-15-mois"
+    label: "12-15 mois"
+    months: { min: 12, max: 15 }
+    granularity: quarterly
+  - id: "013-15-18-mois"
+    label: "15-18 mois"
+    months: { min: 15, max: 18 }
+    granularity: quarterly
+  - id: "014-18-21-mois"
+    label: "18-21 mois"
+    months: { min: 18, max: 21 }
+    granularity: quarterly
+  - id: "015-21-24-mois"
+    label: "21-24 mois"
+    months: { min: 21, max: 24 }
+    granularity: quarterly
+  - id: "016-24-27-mois"
+    label: "24-27 mois (2 ans)"
+    months: { min: 24, max: 27 }
+    granularity: quarterly
+  - id: "017-27-30-mois"
+    label: "27-30 mois"
+    months: { min: 27, max: 30 }
+    granularity: quarterly
+  - id: "018-30-33-mois"
+    label: "30-33 mois"
+    months: { min: 30, max: 33 }
+    granularity: quarterly
+  - id: "019-33-36-mois"
+    label: "33-36 mois (3 ans)"
+    months: { min: 33, max: 36 }
+    granularity: quarterly
+
+  # --- Maternelle ---
+  - id: "020-3-ans-ps"
+    label: "3 ans — Petite section"
+    months: { min: 36, max: 48 }
+    school_year: "2029-2030"
+    cycle: maternelle-ps
+  - id: "021-4-ans-ms"
+    label: "4 ans — Moyenne section"
+    months: { min: 48, max: 60 }
+    school_year: "2030-2031"
+    cycle: maternelle-ms
+  - id: "022-5-ans-gs"
+    label: "5 ans — Grande section"
+    months: { min: 60, max: 72 }
+    school_year: "2031-2032"
+    cycle: maternelle-gs
+
+  # --- Élémentaire ---
+  - id: "023-6-ans-cp"
+    label: "6 ans — CP"
+    months: { min: 72, max: 84 }
+    school_year: "2032-2033"
+    cycle: cycle-2
+  - id: "024-7-ans-ce1"
+    label: "7 ans — CE1"
+    months: { min: 84, max: 96 }
+    school_year: "2033-2034"
+    cycle: cycle-2
+  - id: "025-8-ans-ce2"
+    label: "8 ans — CE2"
+    months: { min: 96, max: 108 }
+    school_year: "2034-2035"
+    cycle: cycle-2
+  - id: "026-9-ans-cm1"
+    label: "9 ans — CM1"
+    months: { min: 108, max: 120 }
+    school_year: "2035-2036"
+    cycle: cycle-3
+  - id: "027-10-ans-cm2"
+    label: "10 ans — CM2"
+    months: { min: 120, max: 132 }
+    school_year: "2036-2037"
+    cycle: cycle-3
+
+  # --- Collège ---
+  - id: "028-11-ans-6e"
+    label: "11 ans — 6e"
+    months: { min: 132, max: 144 }
+    school_year: "2037-2038"
+    cycle: college
+  - id: "029-12-ans-5e"
+    label: "12 ans — 5e"
+    months: { min: 144, max: 156 }
+    school_year: "2038-2039"
+  - id: "030-13-ans-4e"
+    label: "13 ans — 4e"
+    months: { min: 156, max: 168 }
+    school_year: "2039-2040"
+  - id: "031-14-ans-3e"
+    label: "14 ans — 3e"
+    months: { min: 168, max: 180 }
+    school_year: "2040-2041"
+
+  # --- Lycée ---
+  - id: "032-15-ans-2nde"
+    label: "15 ans — Seconde"
+    months: { min: 180, max: 192 }
+    school_year: "2041-2042"
+    cycle: lycee
+  - id: "033-16-ans-1ere"
+    label: "16 ans — Première"
+    months: { min: 192, max: 204 }
+    school_year: "2042-2043"
+  - id: "034-17-18-ans"
+    label: "17-18 ans — Terminale / majorité"
+    months: { min: 204, max: 216 }
+    school_year: "2043-2044"
